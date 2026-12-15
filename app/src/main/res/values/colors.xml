@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#080808</color>
+    <color name="surface_dark">#111014</color>
+    <color name="surface_card">#19151F</color>
+    <color name="purple_primary">#8B5CF6</color>
+    <color name="purple_lavender">#C4B5FD</color>
+    <color name="metallic_silver">#C0C0C0</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A5A1AD</color>
+</resources>
